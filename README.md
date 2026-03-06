@@ -73,5 +73,5 @@ This database system keeps track of:
 ## 👨‍💻 Author
 
 **Zohaib Hassan**
-BS Computer Science — 2nd Semester
+BS Computer Science — 6th Semester
 The Islamia University of Bahawalpur (IUB)
